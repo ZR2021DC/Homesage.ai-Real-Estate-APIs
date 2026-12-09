@@ -5,7 +5,17 @@
 [![Pricing](https://img.shields.io/badge/Pricing-%235177fc)](https://homesage.ai/pricing/)
 [![Website](https://img.shields.io/badge/Homesage.ai-%235177fc)](https://homesage.ai)
 
-Property data, valuations and investment analysis for 160M+ US properties and 200B+ data points. Call 30+ REST endpoints from your own code, or connect the MCP to Claude, ChatGPT, Gemini or Cursor.
+Homesage.ai is real estate AI that turns any US address into answers you can act on. It reads our real estate data on 160M+ US properties and 200B+ data points for you: Rental, flip and Airbnb ROI, estimated value, comparable sales, estimated rent and ARV, a condition score from images, and a line-by-line renovation estimate.
+
+Use it your way:
+
+* Sage, the AI analyst in the web app, for Full Property Reports and Investment Property Search by city, county or ZIP
+* Real Estate APIs with 30+ REST endpoints that put property data inside your product
+* The Homesage.ai real estate MCP, which brings the same data into Claude, ChatGPT and Cursor
+
+Built for investors, realtors, lenders, proptech teams and AI builders.
+
+The API gives you:
 
 - **Look up a property:** property record, estimated value, value history and condition score.
 - **Run the numbers:** comps, estimated ARV, estimated renovation cost, and estimated flip and rental returns.
